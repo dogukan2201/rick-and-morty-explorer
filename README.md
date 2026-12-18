@@ -22,12 +22,12 @@ Ensure you have **Node.js** and **npm** installed. If not, you can download them
 ### Setup
 1. Clone the repository to your local machine:
    ```bash
-   git clone https://github.com/dogukan2201/Rick-MortyStatWeb.git
+   git clone https://github.com/dogukan2201/RickAndMortyStatWeb.git rick-and-morty-explorer
    ```
 
 2. Navigate to the project directory:
    ```bash
-   cd case
+   cd rick-and-morty-explorer
    ```
 
 3. Install the necessary dependencies:
@@ -41,6 +41,3 @@ Ensure you have **Node.js** and **npm** installed. If not, you can download them
    ```
 
 5. The application will be running at **[http://localhost:3000](http://localhost:3000)**.
-
-
-
